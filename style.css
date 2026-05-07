@@ -266,6 +266,56 @@ canvas {
     letter-spacing: 2px;
 }
 
+#music-picker {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+#music-picker .music-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #6a7a90;
+    margin-bottom: 10px;
+}
+
+#music-picker .music-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+}
+
+.music-btn {
+    background: rgba(20, 30, 60, 0.5);
+    border: 1px solid #2a4a70;
+    color: #8aa0c0;
+    padding: 8px 22px;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
+    min-width: 320px;
+}
+
+.music-btn:hover {
+    border-color: #3498db;
+    color: #b8d0ec;
+}
+
+.music-btn.active {
+    border-color: #3498db;
+    color: #3498db;
+    background: rgba(52, 152, 219, 0.12);
+    box-shadow: 0 0 12px rgba(52, 152, 219, 0.2);
+}
+
+.music-btn.unavailable {
+    opacity: 0.45;
+    border-style: dashed;
+}
+
 #start-btn {
     background: none;
     border: 2px solid #3498db;
